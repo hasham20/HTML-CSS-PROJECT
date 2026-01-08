@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: "orbitron";
+    src: url(fonts/Orbitron-VariableFont_wght.ttf) format("TrueType.ttp");
+    font-weight: 400;
+    font-style: normal;
+}
+#container{
+    width: 100%;
+    height: 6em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+}
+#logo {
+    color: whitesmoke;
+    font-family: orbitron, sans-serif;
+    font-size: 1.6rem;
+    letter-spacing: 2px;
+    text-shadow: 0.3em 0.2em 4px rgba(255,255,255,0.5);
+    margin-left: 15px;
+    animation: animation 1.2s ease-out forwards;
+    cursor: pointer;
+}
+ul{
+    width: 34%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: animation 1.4s ease-out forwards;
+}
+
+li a {
+    font-size: 1.1em;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: inline-block;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    transition: transform 0.3s, color 0.3s, text-shadow 0.3s;
+    letter-spacing: 3px;
+}
+
+li a:hover{
+    color: rgb(224, 224, 224);
+    transform: scale(1.1);
+    text-shadow: 0.3rem 0.5rem 5px rgb(146, 146, 146);
+}
+.search-box {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    animation: animation 1.6s ease-out forwards;
+}
+
+.search-box input {
+    padding: 6px 10px;
+    border: 1px solid whitesmoke;
+    border-radius: 6px;
+    outline: none;
+    color: black;
+    font-family: orbitron, sans-serif;
+    font-size: 0.8rem;
+}
+
+.search-box input::placeholder {
+    color: black;
+}
+.nav-btn {
+    padding: 6px 14px;
+    border: 1px solid whitesmoke;
+    border-radius: 6px;
+    background-color: white;
+    color: black;
+    font-family: orbitron, sans-serif;
+    font-size: 0.7rem;
+    cursor: pointer;
+}
+.nav-btn:hover {
+    background-color: #eeeeee;
+}
+@keyframes animation {
+    from {
+        transform: translateY(25px);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+#main{
+    width: 100%;
+    height: 95vh;
+    background-image: url(https://assets.entrepreneur.com/content/3x2/2000/20191112054904-FotoJet32.jpeg);
+    background-size: cover;
+}
+
